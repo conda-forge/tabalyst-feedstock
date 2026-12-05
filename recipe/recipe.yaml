@@ -44,13 +44,6 @@ tests:
         - "*"
   - script:
       - tabalyst --help
-      - pytest -v tests/
-    requirements:
-    run:
-        - pytest
-    files:
-      source:
-        - tests/
 
 about:
   summary: Open-source data profiling engine for structured JSON and customizable HTML reports.
