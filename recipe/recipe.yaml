@@ -45,8 +45,8 @@ tests:
   - script:
       - tabalyst --help
       - pytest -v tests/
-      requirements:
-      run:
+    requirements:
+    run:
         - pytest
     files:
       source:
