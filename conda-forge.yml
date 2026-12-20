@@ -1,7 +1,7 @@
 conda_build_tool: rattler-build
 conda_install_tool: pixi
 bot:
-  inspection: hint-all
+  inspection: hint
 github:
   branch_name: main
   tooling_branch_name: main
