@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.6"
+  version: "0.8.7"
 
 package:
   name: tabalyst
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/tabalyst/tabalyst-${{ version }}.tar.gz
-  sha256: 2235577aa28d29ae30d42c6e58e65b3929b8258f6230c7551c60f1f444c202e4
+  sha256: 7e125d0c0f7649bb4ebeb929585e4fd0cea97da2f653e99043aa3d6d42b78ded
 
 build:
   number: 0
